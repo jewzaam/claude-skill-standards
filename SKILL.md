@@ -1,7 +1,6 @@
 ---
 name: standards
 description: Audit a repository for conformance with the user's personal coding standards at ~/source/standards/. Spawns one agent per standards subdomain, reports applicability and gaps as a Review-<project>-standards.md file compatible with /apply-review. Use when the user asks to check, audit, or validate a codebase against their standards library.
-disable-model-invocation: true
 allowed-tools: Bash(git remote -v),Bash(bash ~/.claude/skills/standards/scripts/applicability.sh)
 ---
 
